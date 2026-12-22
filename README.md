@@ -2,6 +2,16 @@
 
 An AI-assisted animation portfolio by Aditya Singh. The series uses glowing dots on a charcoal wall to tell short stories in portrait and landscape.
 
+[![Dance Duet — two figures in blue and red lift their joined hands on a charcoal wall](media/previews/dance-duet.jpg)](media/dance-duet.mp4)
+
+## Gallery
+
+| Teacher and the Apple Tree | A Boy Becomes King | Fort Reveal |
+| :---: | :---: | :---: |
+| [![A teacher catches a red apple beneath a glowing tree](media/previews/teacher-and-the-apple-tree.jpg)](media/teacher-and-the-apple-tree.mp4) | [![Four glowing scenes follow a boy from his first lesson to his coronation](media/previews/boy-becomes-king.jpg)](media/boy-becomes-king.mp4) | [![A glowing fort with twin towers and a central arch](media/previews/fort-reveal.jpg)](media/fort-reveal.mp4) |
+
+Select an image to open its video.
+
 ## Featured demos
 
 | Demo | Duration | Format |
